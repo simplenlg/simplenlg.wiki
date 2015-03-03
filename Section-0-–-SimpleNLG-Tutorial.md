@@ -8,7 +8,7 @@ The tutorial provides information about the simplenlg library, how to set it up 
 * [Section II – Who uses SimpleNLG?](Section II – Who uses SimpleNLG?)
 * [Section III – Getting started](Section III – Getting started)
 * [Section IV – Lexicon](Section IV – Lexicon)
-* Section V – Generating a simple sentence
+* [Section V – Generating a simple sentence](Section V – Generating a simple sentence)
 * Section VI – Verbs
 * Section VII – What are complements?
 * Section VIII – Adding adjectives via ‘modifier’
