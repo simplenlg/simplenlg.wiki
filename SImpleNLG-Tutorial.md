@@ -1,0 +1,33 @@
+## Introduction
+The tutorial provides information about the simplenlg library, how to set it up and how to use it. The following pages assume that you have a basic knowledge of java and object oriented programming. For example, you will need to understand what a class and an instance of a class are.
+
+## Details
+**Table of contents**
+
+* Section I – What is SimpleNLG?
+* Section II – Who uses SimpleNLG?
+* Section III - Getting started
+* Section IV - Lexicon
+* Section V - Generating a simple sentence
+* Section VI - Verbs
+* Section VII - What are complements?
+* Section VIII - Adding adjectives via ‘modifier’
+* Section IX - Modifiers vs. complements
+* Section X - Adding multiple subjects, objects and complements
+* Section XI - Prepositional phrases
+* Section XII - Different ways of specifying a phrase
+* Section XIII - Generating a sentence with multiple clauses
+* Section XIV - Beyond sentences: Generating paragraphs, sections, lists, documents, oh my!
+* Appendix A - NLG and SimpleNLG
+* Appendix B - Simplenlg and Eclipse
+* Appendix C - Using the NIH Specialist Lexicon
+
+**Contributors:**
+
+* James Christie
+* Albert Gatt
+* Roman Kutlak
+* Donald Matheson
+* Margaret Mitchell
+* Ehud Reiter
+* Chris Venour
