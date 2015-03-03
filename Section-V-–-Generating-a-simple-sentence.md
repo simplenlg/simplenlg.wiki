@@ -8,7 +8,7 @@ In the sample Java class TestMain shown above, we have the statements:
 
 These classes allow you to specify the parts of speech of a sentence and to perform various operations on them. It’s important to note that SimpleNLG provides only a simple grammar: its notions of a sentence, noun phrase, etc., are very basic and are by no means representative of the incredibly varied and complicated grammar of the English language.
 
-Let’s see how we would define and combine various parts of speech to generate a simple sentence such as "Mary chases the monkey". As discussed in Section III, we’ll make use of the SimpleNLG construct SPhraseSpec, which allows us to define a sentence or a clause in terms of its syntactic constituents. This is useful because it allows us to hand different parts of a clause to SimpleNLG, in no particular order, and SimpleNLG will assemble those parts into the appropriate grammatical structure.
+Let’s see how we would define and combine various parts of speech to generate a simple sentence such as "Mary chases the monkey". As discussed in Section III, we’ll make use of the SimpleNLG construct `SPhraseSpec`, which allows us to define a sentence or a clause in terms of its syntactic constituents. This is useful because it allows us to hand different parts of a clause to SimpleNLG, in no particular order, and SimpleNLG will assemble those parts into the appropriate grammatical structure.
 
         SPhraseSpec p = nlgFactory.createClause();
         p.setSubject("Mary");
