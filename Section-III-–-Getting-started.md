@@ -1,5 +1,3 @@
-## Getting Started
-
 It’s important to note that SimpleNLG is a library [1], not an application! This means you cannot run it as a Java program – it does not have a "main" method. You need to create your own Java program which makes use of simplenlg classes and methods.
 
 To enable your program to make use of the simplenlg library, you’ll need to:
