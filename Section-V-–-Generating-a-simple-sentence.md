@@ -1,5 +1,3 @@
-## Generating a simple sentence
-
 In the sample Java class TestMain shown above, we have the statements:
 
         import simplenlg.framework.*;
