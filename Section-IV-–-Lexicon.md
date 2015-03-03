@@ -1,5 +1,3 @@
-## Lexicon
-
 Like other natural language processing systems, SimpleNLG needs information about words; this is called a Lexicon. Simplenlg comes with a simple lexicon built into the system, which is accessed via:
 
         Lexicon lexicon = Lexicon.getDefaultLexicon();
