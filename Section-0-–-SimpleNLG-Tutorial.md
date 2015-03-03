@@ -6,7 +6,7 @@ The tutorial provides information about the simplenlg library, how to set it up 
 
 * [Section I – What is SimpleNLG?](Section I – What is SimpleNLG?)
 * [Section II – Who uses SimpleNLG?](Section II – Who uses SimpleNLG?)
-* Section III - Getting started
+* [Section III - Getting started](Section III - Getting started)
 * Section IV - Lexicon
 * Section V - Generating a simple sentence
 * Section VI - Verbs
