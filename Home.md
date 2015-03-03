@@ -1,7 +1,8 @@
-Introduction
-Simplenlg is a simple Java API designed to facilitate the generation of Natural Language. It was originally developed at the [University of Aberdeen's Department of Computing Science](http://www.abdn.ac.uk/ncs/departments/computing-science/).
+## Introduction
 
-Simplenlg is intended to function as a "realisation engine" for Natural Language Generation architectures, and has been used successfully in a number of projects, including the BabyTalk and BabyTalk-Family Projects.
+SimpleNLG is a simple Java API designed to facilitate the generation of Natural Language. It was originally developed at the [University of Aberdeen's Department of Computing Science](http://www.abdn.ac.uk/ncs/departments/computing-science/).
+
+SimpleNLG is intended to function as a "realisation engine" for Natural Language Generation architectures, and has been used successfully in a number of projects, including the BabyTalk and BabyTalk-Family Projects.
 
 For details of its design and examples of its use, please refer to the following publication:
 
@@ -13,7 +14,7 @@ For other papers and presentations about simplenlg, please see the Papers and Pr
 ## Version history and hosting
 SimpleNLG is currently hosted on GitHub.
 
-Earlier versions of simplenlg can be are no longer being maintained. Please note that earlier versions of simplenlg have different licensing, in particular versions before V4.0 cannot be used commercially.
+Earlier versions of SimpleNLG can be are no longer being maintained. Please note that earlier versions of simplenlg have different licensing, in particular versions before V4.0 cannot be used commercially.
 
 ## Summary of features
 SimpleNLG handles the following:
