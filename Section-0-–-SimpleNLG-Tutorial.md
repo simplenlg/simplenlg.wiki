@@ -31,3 +31,4 @@ The tutorial provides information about the simplenlg library, how to set it up 
 * Margaret Mitchell
 * Ehud Reiter
 * Chris Venour
+* Saad Mahamood
