@@ -13,7 +13,7 @@ The tutorial provides information about the simplenlg library, how to set it up 
 * [Section VII – What are complements?](Section VII – What are complements?)
 * [Section VIII – Adding adjectives via ‘modifier’](Section VIII – Adding adjectives via ‘modifier’)
 * [Section IX – Modifiers vs. complements](Section IX – Modifiers vs. complements)
-* Section X – Adding multiple subjects, objects and complements
+* [Section X – Adding multiple subjects, objects and complements](Section X – Adding multiple subjects, objects and complements)
 * Section XI – Prepositional phrases
 * Section XII – Different ways of specifying a phrase
 * Section XIII – Generating a sentence with multiple clauses
