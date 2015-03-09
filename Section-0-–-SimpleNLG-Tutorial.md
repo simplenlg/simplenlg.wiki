@@ -10,7 +10,7 @@ The tutorial provides information about the simplenlg library, how to set it up 
 * [Section IV – Lexicon](Section IV – Lexicon)
 * [Section V – Generating a simple sentence](Section V – Generating a simple sentence)
 * [Section VI – Verbs](Section VI – Verbs)
-* Section VII – What are complements?
+* [Section VII – What are complements?](Section VII – What are complements?)
 * Section VIII – Adding adjectives via ‘modifier’
 * Section IX – Modifiers vs. complements
 * Section X – Adding multiple subjects, objects and complements
