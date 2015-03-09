@@ -19,8 +19,8 @@ The tutorial provides information about the simplenlg library, how to set it up 
 * [Section XIII – Generating a sentence with multiple clauses](Section XIII – Generating a sentence with multiple clauses)
 * [Section XIV – Beyond sentences: Generating paragraphs, sections, lists, documents, oh my!](Section XIV – Beyond sentences)
 * [Section XV – Appendix A – NLG and SimpleNLG](Section XV – Appendix A – NLG and SimpleNLG)
-* Appendix B – Simplenlg and Eclipse
-* Appendix C – Using the NIH Specialist Lexicon
+* [Section XVI – Appendix B – SimpleNLG and Eclipse](Section XVI – Appendix B – SimpleNLG and Eclipse)
+* [Section XVII – Appendix C – Using the NIH Specialist Lexicon](Section XVII – Appendix C – Using the NIH Specialist Lexicon)
 
 **Contributors:**
 
