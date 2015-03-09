@@ -17,7 +17,7 @@ The tutorial provides information about the simplenlg library, how to set it up 
 * [Section XI – Prepositional phrases](Section XI – Prepositional phrases)
 * [Section XII – Different ways of specifying a phrase](Section XII – Different ways of specifying a phrase)
 * [Section XIII – Generating a sentence with multiple clauses](Section XIII – Generating a sentence with multiple clauses)
-* Section XIV – Beyond sentences: Generating paragraphs, sections, lists, documents, oh my!
+* [Section XIV – Beyond sentences: Generating paragraphs, sections, lists, documents, oh my!](Section XIV – Beyond sentences: Generating paragraphs, sections, lists, documents, oh my!)
 * Appendix A – NLG and SimpleNLG
 * Appendix B – Simplenlg and Eclipse
 * Appendix C – Using the NIH Specialist Lexicon
