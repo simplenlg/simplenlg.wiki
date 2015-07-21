@@ -6,7 +6,7 @@ One way of generating a sentence with multiple clauses is to use the SimpleNLG c
         SPhraseSpec s2 = nlgFactory.createClause("my dog", "like", "big bones");
         SPhraseSpec s3 = nlgFactory.createClause("my horse", "like", "grass");
 
-        CoordinatedPhraseElement c = nlgFactory.createdCoordinatedPhrase();
+        CoordinatedPhraseElement c = nlgFactory.createCoordinatedPhrase();
         // may revert to nlgFactory.createCoordinatedPhrase( ) ;
         c.addCoordinate(s1);
         c.addCoordinate(s2);
