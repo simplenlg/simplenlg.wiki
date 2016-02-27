@@ -56,7 +56,7 @@ We now need to use the Realiser to output the string:
         String output = realiser.realiseSentence(s1);
         System.out.println(output);
 
-It’s important to note that you only need to create the `Lexicon`, `NLGFactory`, and `Realiser` once within your program; you don’t need to create them for every sentence you generate. So a good idea is to create these at the start of your program and user them over the lifetime of the program run.
+It’s important to note that you only need to create the `Lexicon`, `NLGFactory`, and `Realiser` once within your program; you don’t need to create them for every sentence you generate. So a good idea is to create these at the start of your program and use them over the lifetime of the program run.
 
 ## The main steps involved in generating a more complicated sentence
 
