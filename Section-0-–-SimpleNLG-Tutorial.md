@@ -1,5 +1,5 @@
 ## Introduction
-The tutorial provides information about the simplenlg library, how to set it up and how to use it. The following pages assume that you have a basic knowledge of java and object oriented programming. For example, you will need to understand what a class and an instance of a class are.
+The tutorial provides information about the simpleNlg library, how to set it up and how to use it. The following pages assume that you have a basic knowledge of java and object oriented programming. For example, you will need to understand what a class and an instance of a class are.
 
 ## Details
 **Table of contents**
