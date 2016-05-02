@@ -3,7 +3,7 @@ An `SPhraseSpec` can have multiple subjects, objects and complements but not mul
         NPPhraseSpec subject1 = nlgFactory.createNounPhrase("Mary");
         NPPhraseSpec subject2 = nlgFactory.createNounPhrase("your", "giraffe");
 
-        CoordinatedPhraseElement subj = nlgFactory.createdCoordinatedPhrase(subject1, subject2); 
+        CoordinatedPhraseElement subj = nlgFactory.createCoordinatedPhrase(subject1, subject2); 
                   // may revert to nlgFactory.createCoordinatedPhrase( subject1, subject2 ) ;
         p.setSubject(subj);
 The resulting output is:
