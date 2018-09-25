@@ -16,7 +16,7 @@ Similarly, you can have multiple objects and complements in an `SPhraseSpec`. Le
         NPPhraseSpec object1 = nlgFactory.createNounPhrase("the monkey");
         NPPhraseSpec object2 = nlgFactory.createNounPhrase("George");
 
-        CoordinatedPhraseElement obj = nlgFactory.createdCoordinatedPhrase(object1, object2); 
+        CoordinatedPhraseElement obj = nlgFactory.createCoordinatedPhrase(object1, object2); 
                   // may revert to nlgFactory.createCoordinatedPhrase( subject1, subject2 ) ;
         obj.addCoordinate("Martha");
         p.setObject(obj);
