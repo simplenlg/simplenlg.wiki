@@ -1,6 +1,6 @@
 SimpleNLG can be used to help you write a program which generates grammatically correct English sentences. It’s a library (not an application), written in Java, which performs simple and useful tasks that are necessary for natural language generation (NLG).
 
-SimpleNLG is distributed as a stand-alone jar file, available under the Downloads tab. The jar file contains all the classes you'll need, as well as a lexicon (discussed later).  If you are interested in the source, it is available in the Source tab on Google Code.
+SimpleNLG is distributed as a stand-alone jar file, available under the Downloads tab. The jar file contains all the classes you'll need, as well as a lexicon (discussed later).  If you are interested in the source, it is available [here](https://github.com/simplenlg/simplenlg).
 
 Because it’s a library, you will need to write your own Java program which makes use of SimpleNLG classes. These classes will allow you to specify the subject of a sentence (‘my dog’), the exact verb you want to appear in the sentence (‘chase’), the object (‘George’), and additional complements (‘because George looked funny’). You can also use SimpleNLG methods to indicate, for example, that you would like the verb to be in the past tense and expressed in the progressive form (‘was chasing’). If this is already confusing, don't worry -- this tutorial will help you with all of that.
 
